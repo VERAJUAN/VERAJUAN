@@ -85,12 +85,39 @@ I am a **Software Engineer & Solutions Architect** with 6+ years of experience d
 
 ---
 
-### 📊 Key Architectural & Engineering Achievements
+### 💼 Professional Experience & Key Impacts
 
-- 🚀 **Monolith to Microservices Modernization**: Led architectural transitions resulting in **>50% latency reduction** and **3x throughput increase**.
-- ⚙️ **Intelligent Process Automation**: Designed AI and n8n workflows reducing manual and repetitive operations by **70% to 80%**.
-- ⚡ **High-Volume Data Processing**: Built distributed microservices and reporting engines achieving an **80% reduction** in critical report processing times.
-- 🛡️ **DevOps & CI/CD Excellence**: Standardized enterprise build and deployment pipelines, elevating delivery speed and system reliability.
+#### 🔹 **DevOps & CI/CD Specialist / Developer Analyst** | *On City* `(2025 - Present)`
+- Leading the standardization and modernization of build and deployment workflows across **Azure Pipelines**.
+- Establishing architectural standards and development guidelines ensuring consistency, security, and scalability for multiple engineering teams.
+
+#### 🔹 **AI Automation Specialist** | *Universidad Nacional de Córdoba* `(2025 - Present)`
+- Designing and implementing intelligent automation workflows leveraging **n8n, LLMs, MCP (Model Context Protocol), and autonomous AI agents**.
+- Reduced operational and repetitive task time by **70%–80%** through automated data processing and intelligent integrations.
+
+#### 🔹 **Tech Lead** | *CFO Tech* `(2024 - 2025)`
+- Drove technical direction and architecture for mission-critical enterprise systems.
+- Led multidisciplinary teams and made strategic technology decisions aligning product velocity with long-term maintainability.
+
+#### 🔹 **Senior .NET Developer** | *Europ Assistance* `(2024)`
+- Maintained and evolved core business applications in the .NET Framework and Angular ecosystem, ensuring 24/7 reliability for mission-critical services.
+
+#### 🔹 **Senior .NET Developer / Architect** | *Supervielle Project (Dicsys)* `(2022 - 2024)`
+- Engineered high-performance .NET microservices and intelligent reporting architectures, achieving an **80% reduction** in critical report processing times.
+- Built intuitive Angular interfaces to visualize complex data pipelines.
+
+#### 🔹 **Tech Lead & Backend Architect** | *Dicsys* `(2020 - 2022)`
+- Led legacy monolith migration to **Microservices Architecture**, reducing system latency by **>50%** and boosting throughput by **3x**.
+- Spearheaded engineering best practices, technical audits, mentoring, and code reviews across the software factory.
+
+---
+
+### 📊 Key Engineering Highlights
+
+- 🚀 **Architecture Modernization**: Proven track record migrating legacy monoliths to resilient microservices.
+- 🤖 **Applied AI Orchestration**: End-to-end implementation of autonomous agents and RAG pipelines in production.
+- ⚡ **High-Throughput Systems**: Advanced SQL/NoSQL query tuning, index optimization, and distributed caching.
+- 🛡️ **DevOps Culture**: Automated CI/CD pipelines reducing delivery friction and zero-downtime deployments.
 
 ---
 
